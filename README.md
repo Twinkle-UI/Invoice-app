@@ -116,7 +116,7 @@ git push -u origin main
 
 ### 2. Import on Vercel
 1. Go to https://vercel.com → Add New → Project
-2. Import the GitHub repo
+2. Import the GitHub repo 
 3. Framework preset will auto-detect as **Vite**
 4. **Add Environment Variables** (same 6 keys as `.env`)
 5. Click **Deploy**

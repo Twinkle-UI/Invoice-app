@@ -34,6 +34,7 @@ export const defaultInvoice = {
   // Student / client details — editable
   billedTo: {
     name: "Twinkle Kumar",
+     address: "Delhi, India",
     degree: "B.Tech",
     course: "Computer Science Engg.",
   },

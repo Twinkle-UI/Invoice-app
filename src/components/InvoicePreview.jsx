@@ -203,19 +203,20 @@ function PartyCard({ title, party }) {
       )}
 
       <div className="party__name">{party.name}</div>
+       {party.address && (
+        <div className="party__address">{party.address}</div>
+      )}
 
       {/* Student-style fields (Billed To) */}
       {party.degree && (
-        <div className="party__address">{party.degree}</div>
+        <div className="party__address"><strong>{party.degree}</strong></div>
       )}
       {party.course && (
-        <div className="party__address">{party.course}</div>
+        <div className="party__address"><strong>{party.course}</strong></div>
       )}
 
       {/* Corporate-style fields (Billed By) */}
-      {party.address && (
-        <div className="party__address">{party.address}</div>
-      )}
+     
       {party.gstin && (
         <div className="party__meta">
           <strong>GSTIN:</strong> {party.gstin}

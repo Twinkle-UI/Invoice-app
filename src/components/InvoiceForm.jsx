@@ -91,6 +91,12 @@ export default function InvoiceForm({ invoice, onChange }) {
           value={invoice.billedTo.name}
           onChange={(v) => setField("billedTo.name", v)}
         />
+         <Field
+          label="Address"
+          value={invoice.billedTo.address}
+          onChange={(v) => setField("billedTo.address", v)}
+          textarea
+        />
         <Field
           label="Degree"
           value={invoice.billedTo.degree}
