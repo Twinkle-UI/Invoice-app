@@ -1,0 +1,254 @@
+.preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.preview__actions {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+  align-self: flex-end;
+}
+
+/* ---------- Sheet ---------- */
+.sheet {
+  width: 100%;
+  max-width: 900px;
+  background: #fff;
+  padding: 48px 56px;
+  box-shadow: 0 4px 24px rgba(20, 40, 80, 0.08);
+  border-radius: 4px;
+  font-size: 13px;
+  color: var(--text);
+}
+
+.sheet__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 32px;
+}
+
+.sheet__title-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.sheet__title {
+  font-size: 36px;
+  font-weight: 400;
+  color: var(--primary);
+  letter-spacing: -0.5px;
+}
+
+.sheet__badge {
+  background: var(--paid);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 3px;
+}
+
+.sheet__meta-row {
+  display: flex;
+  gap: 12px;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.sheet__meta-label {
+  color: var(--text-muted);
+  min-width: 90px;
+}
+
+.sheet__meta-value { font-weight: 600; }
+
+.sheet__brand {
+  border: 2px solid var(--primary);
+  padding: 10px 16px;
+  text-align: center;
+  line-height: 1.1;
+}
+
+/* When brand has an image logo, remove the box styling */
+.sheet__brand:has(.sheet__brand-logo) {
+  border: none;
+  padding: 0;
+}
+
+.sheet__brand-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--primary);
+  letter-spacing: 1px;
+}
+
+.sheet__brand-sub {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--primary);
+  letter-spacing: 1.5px;
+}
+
+.sheet__brand-logo {
+  max-width: 160px;
+  max-height: 70px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* ---------- Parties ---------- */
+.parties {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.party {
+  background: var(--primary-soft);
+  padding: 20px 22px;
+  border-radius: 6px;
+  line-height: 1.6;
+}
+
+.party__title {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.party__name {
+  font-weight: 700;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.party__address { font-size: 13px; }
+.party__meta { font-size: 13px; }
+
+/* Party logo */
+.party__logo-wrap {
+  background: #fff;
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin-bottom: 10px;
+  display: inline-block;
+  max-width: 100%;
+}
+
+.party__logo {
+  display: block;
+  max-width: 180px;
+  max-height: 56px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* ---------- Items table ---------- */
+.items-section { margin-bottom: 28px; }
+
+.items-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.items-table thead tr { background: var(--primary-soft); }
+
+.items-table th {
+  padding: 12px 8px;
+  text-align: center;
+  font-weight: 600;
+  color: var(--primary);
+  font-size: 12px;
+}
+
+.items-table td {
+  padding: 14px 8px;
+  vertical-align: top;
+  border-bottom: 1px solid var(--border);
+}
+
+.items-table__title { font-weight: 600; }
+.items-table__total { font-weight: 600; }
+
+/* ---------- Footer grid ---------- */
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 32px;
+  margin-bottom: 32px;
+}
+
+.footer-grid__left { display: flex; flex-direction: column; gap: 20px; }
+
+.in-words { font-size: 13px; line-height: 1.6; }
+
+.bank-card {
+  background: var(--primary-soft);
+  padding: 18px 22px;
+  border-radius: 6px;
+}
+
+.bank-card h3 {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.bank-card__row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  padding: 4px 0;
+}
+
+.bank-card__label { font-weight: 600; }
+
+.footer-grid__right {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 4px;
+}
+
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  padding: 6px 0;
+  color: var(--text);
+}
+
+.total-row span:first-child { color: var(--text-muted); }
+
+.grand-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-top: 2px solid var(--text);
+  border-bottom: 2px solid var(--text);
+  margin-top: 4px;
+}
+
+.grand-total span { font-size: 16px; font-weight: 700; }
+.grand-total strong { font-size: 18px; }
+
+.sheet__footer {
+  text-align: center;
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px dashed var(--border);
+}
